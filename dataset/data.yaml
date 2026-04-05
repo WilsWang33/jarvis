@@ -1,0 +1,46 @@
+# YOLOv8 dataset configuration for Dota Auto Chess hero detection
+# Edit the 'names' list to match your labeled hero classes (must match label files).
+
+path: ../dataset    # Relative to the script that launches training
+train: images/train
+val: images/val
+
+# Number of classes = number of heroes you labeled
+nc: 33
+
+# Class names — must match the order in your LabelImg label files
+# Edit this list to exactly match the heroes you annotated
+names:
+  - 龙骑士
+  - 混沌骑士
+  - 龙将
+  - 月之骑士
+  - 影魔骑士
+  - 圣堂刺客
+  - 暗影萨满
+  - 风行者
+  - 女巫医生
+  - 火女
+  - 撼地神牛
+  - 沙王
+  - 冥界亚龙
+  - 斧王
+  - 船长
+  - 屠夫
+  - 剑圣
+  - 幽鬼
+  - 旅行者
+  - 神灵武士
+  - 复仇之魂
+  - 蝙蝠骑士
+  - 赏金猎人
+  - 帕克
+  - 影魔
+  - 瘟疫法师
+  - 剧毒法师
+  - 憎恶
+  - 恐怖利刃
+  - 凤凰
+  - 德鲁伊
+  - 精灵龙
+  - 虚空龙卫
